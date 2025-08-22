@@ -1,0 +1,35 @@
+<div class="wrap">
+  <h1>10320 챌린지</h1>
+  <div class="sub">시작을 누르고, 정확히 <b>10,320ms</b>에 가깝게 <b>정지</b>하세요. (멈춘 시간과 오차가 표시됩니다)</div>
+
+  <div class="target">
+    <div>목표값:</div>
+    <div class="num" id="target">10,320 ms</div>
+  </div>
+
+  <div class="screen">
+    <div class="big" id="timer">0 ms</div>
+    <div class="label">
+      <span id="status" class="muted">대기 중</span>
+    </div>
+    <div class="bar" aria-hidden="true">
+      <div class="fill" id="fill"></div>
+    </div>
+    <div class="row">
+      <span class="pill">내 기록: <b id="score">-</b></span>
+      <span class="pill">오차: <b id="diff">-</b></span>
+      <span class="pill">최고기록(오차): <b id="best">-</b></span>
+    </div>
+  </div>
+
+  <div class="grid">
+    <button id="start" class="primary">시작</button>
+    <button id="stop">정지</button>
+    <button id="reset" class="danger">리셋</button>
+    <button id="copy">결과 복사</button>
+  </div>
+
+  <div class="foot small">
+    팁: 정지 후 <b>결과 복사</b>를 눌러 점수/오차를 붙여넣고, 화면을 캡처해 구글폼에 제출하세요.
+  </div>
+</div>
